@@ -1,0 +1,74 @@
+<idea-plugin>
+    <id>com.cmdswitch.CmdSwitch</id>
+    <name>CmdSwitch</name>
+    <vendor url="https://github.com">CmdSwitch</vendor>
+
+    <description>
+        Switch between open IntelliJ IDEA project windows using Cmd+number shortcuts.
+        Press Cmd+1 for the 1st window, Cmd+2 for the 2nd, and so on up to Cmd+9.
+        On non-Mac systems, use Ctrl+number instead.
+    </description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <actionPromoter implementation="com.cmdswitch.cmdswitch.WindowSwitchActionPromoter"/>
+    </extensions>
+
+    <actions>
+        <action id="com.cmdswitch.SwitchWindow1" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 1" description="Focus the 1st open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 1"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 1"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 1"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow2" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 2" description="Focus the 2nd open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 2"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 2"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 2"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow3" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 3" description="Focus the 3rd open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 3"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 3"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 3"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow4" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 4" description="Focus the 4th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 4"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 4"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 4"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow5" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 5" description="Focus the 5th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 5"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 5"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 5"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow6" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 6" description="Focus the 6th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 6"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 6"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 6"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow7" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 7" description="Focus the 7th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 7"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 7"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 7"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow8" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 8" description="Focus the 8th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 8"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 8"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 8"/>
+        </action>
+        <action id="com.cmdswitch.SwitchWindow9" class="com.cmdswitch.cmdswitch.SwitchWindowAction"
+                text="Switch to Window 9" description="Focus the 9th open project window">
+            <keyboard-shortcut keymap="Mac OS X" first-keystroke="meta 9"/>
+            <keyboard-shortcut keymap="Mac OS X 10.5+" first-keystroke="meta 9"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl 9"/>
+        </action>
+    </actions>
+</idea-plugin>
